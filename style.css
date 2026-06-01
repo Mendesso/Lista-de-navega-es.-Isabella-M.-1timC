@@ -1,0 +1,37 @@
+body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color:black;
+    
+}
+nav {
+        background-color:dimgray;
+        width:fit-content;
+        padding: 10px;
+    }
+    ul {
+        list-style: none;
+    }
+
+    .Fone {
+        color: blue;
+    }
+
+    .videos {
+
+        color:indigo;
+    }
+
+    .Virginia{
+        color:chocolate;
+    }
+
+    .Roupas{
+        color:lemonchiffon;
+    }
+
+    .Romances {
+        color:darkred
+    }
